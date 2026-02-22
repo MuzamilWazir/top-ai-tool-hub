@@ -14,6 +14,7 @@ const app = express();
 app.use(
   cors({
     origin: [
+      "https://top-ai-tool-hub-64mb.vercel.app",
       "http://localhost:3000",
       "https://www.topaitoolshub.com",
       "https://top-ai-tools-hub.vercel.app",
