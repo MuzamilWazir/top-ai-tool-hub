@@ -2,6 +2,8 @@ import DeleteButton from "@/components/Sections/DeleteButton/UserDeleteButton";
 import Link from "next/link";
 import React from "react";
 
+export const dynamic = "force-dynamic";
+
 async function getUsers(page = 1) {
   const res = await fetch(
     `${process.env.NEXT_PUBLIC_API_URL}/api/user/getUsers?page=${page}&limit=10`,

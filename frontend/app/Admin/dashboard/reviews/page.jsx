@@ -1,6 +1,8 @@
 import ReviewDeleteButton from "@/components/Sections/DeleteButton/ReviewDeleteButton";
 import React from "react";
 
+export const dynamic = "force-dynamic";
+
 async function page() {
   try {
     const apiUrl = process.env.NEXT_PUBLIC_API_URL;
